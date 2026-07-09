@@ -52,6 +52,8 @@ cd web && npm install && npm run dev
 cd infra && npm install && npx cdk synth
 ```
 
-> Status: **structure/skeleton only.** Handlers and stacks are stubs with
-> `TODO(Phase N)` markers and FR/NFR references. Phase 0 is the next step —
-> implement `shared-stack` and deploy the placeholder SPA over CloudFront.
+> Status: **frontend built, backend scaffolded.** The `web/` SPA is a complete,
+> runnable UI for all five features (Sunrise theme, mock data) — `cd web && npm run dev`.
+> The `infra/` stacks and `services/` handlers are still stubs with `TODO(Phase N)`
+> markers and FR/NFR references. Next step: Phase 0 — implement `shared-stack`,
+> then wire the SPA's `src/api/client.ts` to the real API in place of `src/mocks/`.
