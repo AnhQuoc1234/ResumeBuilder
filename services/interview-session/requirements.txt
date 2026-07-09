@@ -1,0 +1,2 @@
+# interview-session runtime deps (Python 3.12). boto3 provided by the Lambda runtime.
+# boto3 covers Bedrock and (behind the flag) Transcribe + Polly.

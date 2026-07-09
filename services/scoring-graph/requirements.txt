@@ -1,0 +1,4 @@
+# scoring-graph runtime deps (Python 3.12). boto3 provided by the Lambda runtime.
+langgraph
+langchain-core
+# langchain-aws  # Bedrock chat models for Agents 1 & 2

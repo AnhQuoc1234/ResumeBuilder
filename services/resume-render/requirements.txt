@@ -1,0 +1,4 @@
+# resume-render runtime deps (Python 3.12). boto3 provided by the Lambda runtime.
+# Add a PDF/templating lib here, e.g.:
+# reportlab
+# or weasyprint (needs a container image if native deps exceed the zip limit)

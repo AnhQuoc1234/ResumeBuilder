@@ -1,0 +1,1 @@
+# linkedin-analyze runtime deps (Python 3.12). boto3 provided by the Lambda runtime.

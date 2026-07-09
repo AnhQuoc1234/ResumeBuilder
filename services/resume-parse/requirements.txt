@@ -1,0 +1,2 @@
+# resume-parse runtime deps (Python 3.12). boto3 is provided by the Lambda runtime.
+# boto3 is used for Textract, S3, DynamoDB, and Bedrock (Nova Lite fallback).
